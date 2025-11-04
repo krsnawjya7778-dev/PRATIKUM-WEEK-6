@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pratikum 7.3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            margin: 0;
+            padding-top: 50px;
+            background-color: #f0f0f0;
+        }
+        
+        .browser-frame {
+            width: 90%;
+            max-width: 800px;
+            border: 1px solid #ccc;
+            background-color: white;
+            border-radius: 5px;
+        }
+        
+        .grid-container {
+            display: grid;
+            grid-template-columns: 1fr 3fr; 
+            grid-template-rows: 100px 150px 150px; 
+            gap: 20px; 
+            width: 100%;
+            padding: 15px; 
+            box-sizing: border-box;
+        }
+
+        .box {
+            border: 2px solid #333; 
+        }
+
+        .green-box {
+            background-color: green;
+            grid-column: 1 / 3;
+            grid-row: 1;
+        }
+
+        .yellow-box-top {
+            background-color: khaki;
+            grid-column: 1; 
+            grid-row: 2;
+        }
+        
+        .orange-box {
+            background-color: red;
+            grid-column: 2; 
+            grid-row: 2;
+        }
+
+        .yellow-box-bottom {
+            background-color: khaki;
+            grid-column: 1; 
+            grid-row: 3;
+        }
+
+        .blue-box {
+            background-color: blue;
+            grid-column: 2; 
+            grid-row: 3;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="browser-frame">
+        <div class="grid-container">
+            <div class="box green-box"></div>
+            
+            <div class="box yellow-box-top"></div> 
+            
+            <div class="box orange-box"></div>
+            
+            <div class="box yellow-box-bottom"></div> 
+            
+            <div class="box blue-box"></div> 
+        </div>
+    </div>
+    
+</body>
+</html>
